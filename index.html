@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Современный сайт | Инновационные решения</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифты Google Fonts для современного вида -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- Подключаем Font Awesome 6 (бесплатные иконки) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Хедер с навигацией -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-cube"></i>
+                <span>Innovate<span>Hub</span></span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#services" class="nav-link">Услуги</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#portfolio" class="nav-link">Проекты</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero секция -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">Будущее уже здесь</div>
+                    <h1>Создаем цифровые <span class="gradient-text">решения</span> мирового уровня</h1>
+                    <p>Мы объединяем дизайн, технологии и стратегию, чтобы вывести ваш бизнес на новый уровень. Инновации, которые работают.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Начать проект <i class="fas fa-arrow-right"></i></a>
+                        <a href="#services" class="btn btn-outline">Наши услуги</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-img-wrapper">
+                        <i class="fas fa-chart-line"></i>
+                        <i class="fas fa-code"></i>
+                        <i class="fas fa-rocket"></i>
+                        <i class="fas fa-palette"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-wave">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Секция услуг -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Что мы делаем</span>
+                    <h2>Наши ключевые <span class="gradient-text">услуги</span></h2>
+                    <p>Полный цикл разработки цифровых продуктов: от идеи до масштабирования</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Web-разработка</h3>
+                        <p>Современные сайты и веб-приложения на React, Vue и Node.js. Высокая производительность и адаптивный дизайн.</p>
+                        <a href="#" class="service-link">Узнать больше <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Мобильные приложения</h3>
+                        <p>Нативные и кроссплатформенные приложения для iOS и Android. Flutter, Swift, Kotlin.</p>
+                        <a href="#" class="service-link">Узнать больше <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                        <h3>Cloud & DevOps</h3>
+                        <p>Масштабируемая инфраструктура в AWS/Azure, CI/CD пайплайны и оптимизация затрат.</p>
+                        <a href="#" class="service-link">Узнать больше <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Digital стратегия</h3>
+                        <p>Аналитика, SEO, маркетинг и консалтинг для роста вашего бизнеса в онлайне.</p>
+                        <a href="#" class="service-link">Узнать больше <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция О нас / статистика -->
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about-content">
+                    <span class="section-tag">О компании</span>
+                    <h2>Мы превращаем сложные <span class="gradient-text">идеи</span> в элегантные решения</h2>
+                    <p>За 7 лет работы мы реализовали более 120 успешных проектов для стартапов и крупного бизнеса. Наша команда — это эксперты мирового уровня, объединенные страстью к технологиям.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="120">0</span>
+                            <span class="stat-label">Проектов</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="45">0</span>
+                            <span class="stat-label">Специалистов</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">Клиентов</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-img-placeholder">
+                        <i class="fas fa-users"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция портфолио -->
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Наши работы</span>
+                    <h2>Последние <span class="gradient-text">проекты</span></h2>
+                    <p>Реальные кейсы, которые принесли результат нашим клиентам</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>AI аналитика</h3>
+                            <p>Платформа для обработки данных</p>
+                            <a href="#" class="btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>Финтех приложение</h3>
+                            <p>Мобильный банк нового поколения</p>
+                            <a href="#" class="btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>E-commerce платформа</h3>
+                            <p>Масштабируемый интернет-магазин</p>
+                            <a href="#" class="btn-small">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция контактов -->
+        <section id="contact" class="contact">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="section-tag">Свяжитесь с нами</span>
+                    <h2>Готовы обсудить ваш <span class="gradient-text">проект?</span></h2>
+                    <p>Оставьте заявку, и наш менеджер свяжется с вами в течение 24 часов.</p>
+                    <div class="contact-details">
+                        <div class="contact-detail"><i class="fas fa-phone-alt"></i> +7 (999) 123-45-67</div>
+                        <div class="contact-detail"><i class="fas fa-envelope"></i> hello@innovatehub.com</div>
+                        <div class="contact-detail"><i class="fas fa-map-marker-alt"></i> Москва, ул. Тверская, 12</div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Сообщение"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full">Отправить сообщение <i class="fas fa-paper-plane"></i></button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fas fa-cube"></i>
+                    <span>Innovate<span>Hub</span></span>
+                </div>
+                <p>Создаем технологии, которые меняют мир к лучшему.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#portfolio">Проекты</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Услуги</h4>
+                <ul>
+                    <li><a href="#">Web разработка</a></li>
+                    <li><a href="#">Мобильные приложения</a></li>
+                    <li><a href="#">Cloud решения</a></li>
+                    <li><a href="#">UI/UX дизайн</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Подписка</h4>
+                <p>Получайте новости о технологиях первыми</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ваш email">
+                    <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 InnovateHub. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
